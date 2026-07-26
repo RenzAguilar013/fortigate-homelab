@@ -28,7 +28,7 @@ This homelab simulates a small enterprise network using VMware Workstation and a
                VMware VMnet2 (Host-only)
                          │
                 Windows 11 Pro VM
-                IP: 10.10.10.100
+                IP: 10.10.10.10
                 Gateway: 10.10.10.1
 ```
 
